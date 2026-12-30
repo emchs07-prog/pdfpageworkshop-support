@@ -69,6 +69,7 @@
               background:color-mix(in srgb, var(--accent) 14%, transparent); }
   .card h3 { font-size:1.06rem; margin:12px 0 6px; line-height:1.5; }
   .card p { margin:0; color:var(--mute); font-size:.94rem; }
+  .tag { display:inline-block; font-size:.72rem; font-weight:700; color:var(--accent2); }
   .card .tag { display:inline-block; font-size:.72rem; font-weight:700; color:var(--accent2); margin-left:6px; vertical-align:2px; }
   .codes { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin:28px 0 0; padding:0; list-style:none; }
   .codes li { font-family:Menlo, ui-monospace, monospace; font-size:.85rem; background:var(--code); color:var(--codetext); border-radius:8px; padding:4px 12px; }
@@ -171,6 +172,7 @@
     <div class="card"><span class="ic" aria-hidden="true">✂️</span><h3>抜き出しと画像の書き出し</h3><p>選んだページだけを別の PDF に。ページを JPEG 画像にも書き出せます（iPhone・iPad は写真アプリへも。複数ページをまとめるのはプロ機能）。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">🖨️</span><h3>両面スキャンを交互に</h3><p>表と裏で別々になったスキャンを、表1・裏1・表2…の順に合わせます。裏を逆順で読んだ場合にも対応（プロ機能）。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">📑</span><h3>今の並びのまま印刷</h3><p>全ページ、選んだページ、「1-3, 7」のような番号の指定から選んで印刷できます。</p></div>
+    <div class="card"><span class="ic" aria-hidden="true">🗃️</span><h3>複数の PDF をまとめて印刷<span class="tag">1.5 から</span></h3><p>PDF やフォルダを並べて、印刷の設定を一度選ぶだけ。1つずつ開かずに、上から順に続けて印刷できます（Mac）。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">🗂️</span><h3>複数の書類をタブで</h3><p>複数の PDF を開いておけて、ページを別の書類へ写せます。元の書類はそのまま。</p></div>
     <div class="card"><span class="ic" aria-hidden="true">↩️</span><h3>何段階でも取り消せる</h3><p>保存するまで元のファイルには書き込みません。間違えても、何段階でも元に戻せます。</p></div>
   </div>
@@ -232,6 +234,7 @@
   <li>ページの複製、空白ページの挿入、全ページの逆順。</li>
   <li>両面スキャンの表と裏を交互に合わせる（Mac はページメニューかボタン列の「その他」、iPhone / iPad は下のバーの「その他」）。下の「よくある質問」に使い方があります。</li>
   <li>今の並びと向きのままの印刷（Mac はボタン列の「印刷」、iPhone / iPad は右上のプリンタのボタン）。全ページ・選んだページ・「1-3, 7」のように番号で指定したページから選べます。番号は今の並びで数えます。</li>
+  <li>複数の PDF をまとめて印刷（Mac。<span class="tag">1.5 から</span>）。「ファイル」メニューかボタン列の「印刷」から「複数の PDF をまとめて印刷…」を選び、出てきたウインドウに PDF やフォルダをドロップします。フォルダは、その直下にある PDF を名前順に並べます。順番はドラッグで変えられます。印刷するのは保存してある内容なので、編集中の書類は先に保存してください。</li>
   <li>変更は何段階でも取り消せます（Mac は ⌘Z、iPhone / iPad は右上の矢印ボタン）。</li>
 </ul>
 </div></section>
